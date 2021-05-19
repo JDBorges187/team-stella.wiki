@@ -52,6 +52,7 @@ Stella is a Merch Shop where users can purchase all of their favorite merch.
 
 ## 8. User Profile
 * Display user details
+* Edit user profile details (email, name, profile picture, etc)
 * User orders
 * Wish list (BONUS)
 
