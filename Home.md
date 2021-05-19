@@ -6,6 +6,10 @@ Scorecard: [https://docs.google.com/spreadsheets/d/1ixqcwroX9pLZuivbljp1HjS-PGqO
 
 List of features needed for the minimum viable product, MVP
 
+## [User Stories]
+
+User Stories
+
 ## [Database Schema]
 
 Schema of the PostgresQL database
@@ -20,6 +24,8 @@ accessing the database from the backend
 Routes that return an HTML page that the user can interact with
 
 [Feature List]: ./Feature-List
+
+[User Stories]: ./User-Stories
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
