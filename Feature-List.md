@@ -57,11 +57,11 @@ Stella is a Merch Shop where users can purchase all of their favorite merch.
 * Wish list (BONUS)
 
 ## 9. Bonus Features
-### Categories
-### Wish List / Likes
-### Create Products to Sell
-### Filter reviews by rating
-### Sorting reviews by rating
-### Sorting products on the product list page by rating
-### Sorting products on the product list page by price
+* Categories
+* Wish List / Likes
+* Create Products to Sell
+* Filter reviews by rating
+* Sorting reviews by rating
+* Sorting products on the product list page by rating
+* Sorting products on the product list page by price
 
