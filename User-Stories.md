@@ -32,7 +32,22 @@
     * I would like to be able to navigate the website as if I was an authorized user.
     * I would like to be able to easily leave the demo.
 
+# Products
+* As a user 
+  * I would like to be able to view a list of products
+  * I would like to be able to view the details of a product
+  
+# Shopping Cart
+  * I would like to get redirected to the login page when viewing the cart if I'm not signed in
+  * If I am logged in:
+    * I want to be able to view my shopping cart
+    * I would like to be able to add a product to my cart
+    * I want to be able to remove things from my cart
+    * I want to be able to edit the item quantity
+    * I want to be able to complete my purchase
+
 # Review
+* As a user, I would like to be able to view a list of reviews on the product details page
 * As a logged in user
   * When viewing a product:
     * I would like to be able to leave a review.
@@ -42,3 +57,6 @@
       * I would like to be able to update/edit my review after I left it.
       * I would like to be able to delete my review.
 
+# Search
+  * As a user, I want to be able to search for products
+  
