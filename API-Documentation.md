@@ -24,6 +24,9 @@
 ### `GET /api/products/:id`
  * Returns product details for a single product matching the product id.
 
+### `GET /api/products/:productId/reviews`
+ * Get all reviews for a product
+
 ## Orders
 
 ### `POST /api/orders`
@@ -31,8 +34,27 @@
  * `{ productId: qty, productId: qty
  }`
 
+### `GET /api/orders` (Bonus)
+ * Return an authorized users order
+
+### `PUT /api/orders/:id` 
+ * Modify an existing order
+
+### `DELETE /api/orders/:id`
+ * Cancels an existing order
 
 
+## Reviews
+
+### `POST /api/reviews`
+ * Creates a new product review
+ * `{ productId: 12 , rating; 5, review: "This was awesome!" }` 
+
+### `PUT /api/reviews/:reviewId` 
+ * Modify an existing review
+
+### `DELETE /api/reviews/:reviewId`
+ * Deletes a review
 
 
 
