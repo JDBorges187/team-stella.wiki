@@ -11,7 +11,7 @@
 
 ### `POST /api/users/signup`
  * Takes the form with user credentials and creates a new user in the database
- * { first_name: 'First Name', last_name: 'Last Name', email: 'email@email.com', password: 'password', confirm_password: 'password'}
+ * `{ first_name: 'First Name', last_name: 'Last Name', email: 'email@email.com', password: 'password', confirm_password: 'password'}`
 
 ## `GET /api/users/logout`
  * Logs out the user
