@@ -1,5 +1,7 @@
 Welcome to the team-stella wiki!
 
+Live Link: [https://stella-racing.herokuapp.com/](https://stella-racing.herokuapp.com/)
+
 ## [Feature List]
 
 List of features needed for the minimum viable product, MVP
